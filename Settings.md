@@ -1,6 +1,6 @@
 # Settings
 
-![The Settings window](images/settings.png)
+![The Settings window](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/settings.png)
 
 Open Settings from the **Session** row's gear, the palette's **☰** menu, the tray icon, or a module's **⋯** menu.
 
@@ -51,7 +51,7 @@ The footer contains **Auto**, **Check for updates**, the version and **Quit**.
 
 ## Modules
 
-![The Modules tab](images/settings-modules.png)
+![The Modules tab](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/settings-modules.png)
 
 The module list is grouped into **core**, **picker** and **utility**. Each row can be mounted, hidden, added as another instance, sized under **Module size**, previewed and deleted. **Trash** and **Remove unused settings files** remove leftovers.
 

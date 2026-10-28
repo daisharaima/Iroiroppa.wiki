@@ -2,7 +2,7 @@
 
 A palette is built from **modules**: small panels that each do one job.
 
-![The default palette](images/palette.png)
+![The default palette](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/palette.png)
 
 ## Move and resize
 
@@ -38,7 +38,7 @@ Click **☰** in the palette's title bar.
 - Drag a palette edge against another to snap them; **Unsnap** separates them.
 - **Settings → Layout** lists palettes and provides **Duplicate**, **Export** and **Delete**.
 
-![The Layout tab](images/settings-layout.png)
+![The Layout tab](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/settings-layout.png)
 - **Import…** restores an exported palette.
 
 ## Modules and workspaces

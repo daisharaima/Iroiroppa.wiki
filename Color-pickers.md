@@ -2,7 +2,7 @@
 
 All pickers edit the same color.
 
-![The default palette with the Color Wheel and Color Slices](images/palette.png)
+![The default palette with the Color Wheel and Color Slices](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/palette.png)
 
 Each picker has a **Model** option in its **⋯** menu. Models are grouped as **OKLab**, **CIELAB** and **HelmGen**; **Settings → Appearance → Color model family** can limit every list to one family.
 

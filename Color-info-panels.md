@@ -1,6 +1,6 @@
 # The smaller panels
 
-![The default palette](images/palette.png)
+![The default palette](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/palette.png)
 
 ## Session
 

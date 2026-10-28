@@ -27,7 +27,7 @@ Open **Settings → General → Auto-hide** and switch it off. Iroiroppa then st
 
 ## Set a shortcut
 
-![The Shortcuts tab](images/settings-shortcuts.png)
+![The Shortcuts tab](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/settings-shortcuts.png)
 
 1. Open **Settings → Shortcuts**.
 2. Select **General → Iroiroppa**.

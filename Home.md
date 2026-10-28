@@ -2,7 +2,7 @@
 
 Iroiroppa is a color picker for Clip Studio Paint on Windows. It floats above the canvas and sends the color you choose to Clip Studio Paint.
 
-![The Iroiroppa palette](images/palette.png)
+![The Iroiroppa palette](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/palette.png)
 
 ## Start here
 

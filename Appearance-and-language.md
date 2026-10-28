@@ -1,6 +1,6 @@
 # Appearance and language
 
-![The Appearance tab](images/settings-appearance.png)
+![The Appearance tab](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/settings-appearance.png)
 
 ## Color model family
 

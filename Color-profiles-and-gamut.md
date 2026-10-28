@@ -2,7 +2,7 @@
 
 Clip Studio Paint stores colors as numbers. The document's color profile gives those numbers their meaning, and it is not sent over the connection. Tell Iroiroppa the profile once for each document type.
 
-![The color-profile list in Settings](images/settings.png)
+![The color-profile list in Settings](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/settings.png)
 
 ## Set the profile
 

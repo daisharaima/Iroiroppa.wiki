@@ -2,7 +2,7 @@
 
 Iroiroppa connects through **Companion Mode**, the same feature the official phone app uses.
 
-![The Session dot and color-profile dropdown](images/palette.png)
+![The Session dot and color-profile dropdown](https://raw.githubusercontent.com/wiki/daisharaima/Iroiroppa/images/palette.png)
 
 ## First connection
 
