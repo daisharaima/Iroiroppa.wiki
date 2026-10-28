@@ -6,10 +6,8 @@
 
 ### Every day
 - [The tray icon and the hotkey](Tray-and-hotkey)
-- [Arrange your palette](Arrange-your-palette)
-- [Color pickers](Color-pickers)
-- [The smaller panels](Color-info-panels)
-- [CSP Shortcuts panel](CSP-Shortcuts-panel)
+- [Customize your palette](Customize-your-palette)
+- [Module list](Module-List)
 
 ### Color and settings
 - [Color profiles and gamut](Color-profiles-and-gamut)
